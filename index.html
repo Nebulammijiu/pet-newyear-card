@@ -122,7 +122,7 @@ if(!m.naturalWidth)return
 let z=Math.max(1080/m.naturalWidth,h/m.naturalHeight)*Number($('zoom').value),w=z*m.naturalWidth,b=z*m.naturalHeight
 dx=Math.max((1080-w)/2,Math.min(dx,(w-1080)/2));dy=Math.max((h-b)/2,Math.min(dy,(b-h)/2))
 x.fillStyle='#fff7e9';x.fillRect(0,0,1080,h);x.drawImage(m,540-w/2+dx,(h-b)/2+dy,w,b)
-let g=x.createLinearGradient(0,h-785,0,h);g.addColorStop(0,'#200b0300');g.addColorStop(.49,'#230b0799');g.addColorStop(1,'#1b0907eb');x.fillStyle=g;x.fillRect(0,h-785,1080,735)
+let g=x.createLinearGradient(0,h-785,0,h);g.addColorStop(0,'#200b0300');g.addColorStop(.49,'#230b0799');g.addColorStop(1,'#1b0907eb');x.fillStyle=g;x.fillRect(0,0,c.width,h)
 x.save();x.shadowColor='#30100975';x.shadowBlur=9;x.shadowOffsetY=3
 block('to',[['To',72,h-542,74,108,'italic','#ffe8ac','left'],[$('to').value.trim()||'我的铲屎官',175,h-539,48,700,'600','#fff9e9','left']])
 block('title',[[$('title').value.trim()||data[i][0],68,h-417,132,815,'900','#fff9e9','left']],true)
